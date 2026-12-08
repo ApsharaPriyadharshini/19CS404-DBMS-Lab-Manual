@@ -37,124 +37,187 @@ HAVING condition;
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+---
+How many appointments are scheduled for each doctor?
 
-```sql
--- Paste your SQL code below for Question 1
+Sample table:Appointments Table
+
+```
+select DoctorID, count(*) as TotalAppointments from Appointments Group by DoctorID;
 ```
 
 **Output:**
+<img width="1307" height="550" alt="image" src="https://github.com/user-attachments/assets/7fe99678-3b0e-4d41-8140-80c374825125" />
 
-![Output1](output.png)
 
 **Question 2**
 ---
--- Paste Question 2 here
+Write SQL query to extract the email domain from each patient's email address and count the number of patients with the same email domain.
 
-```sql
--- Paste your SQL code below for Question 2
+Sample table: Patients Table
+
+```
+select 
+    substr(Email,instr(Email,'@')+1) as EmailDomain,
+    count(*) as TotalPatients
+from Patients
+group by EmailDomain;
 ```
 
 **Output:**
 
-![Output2](output.png)
+<img width="1307" height="332" alt="image" src="https://github.com/user-attachments/assets/0c3ce8c4-4401-4db4-bdef-9bba98de29d2" />
+
 
 **Question 3**
 ---
--- Paste Question 3 here
+Write a SQL query to calculate total purchase amount of all orders. Return total purchase amount.
 
-```sql
--- Paste your SQL code below for Question 3
+Sample table: orders
+
+ord_no purch_amt ord_date customer_id salesman_id
+
+70001 150.5 2012-10-05 3005 5002
+
+70009 270.65 2012-09-10 3001 5005
+
+70002 65.26 2012-10-05 3002 5001
+
+```
+select sum(purch_amt) as TOTAL from orders;
 ```
 
 **Output:**
+<img width="1310" height="308" alt="image" src="https://github.com/user-attachments/assets/3450821b-88f3-463a-81db-6de34ec1361f" />
 
-![Output3](output.png)
 
 **Question 4**
 ---
--- Paste Question 4 here
+Write a SQL query to find the maximum purchase amount.
 
-```sql
--- Paste your SQL code below for Question 4
+Sample table: orders
+
+ord_no purch_amt ord_date customer_id salesman_id
+
+70001 150.5 2012-10-05 3005 5002
+
+70009 270.65 2012-09-10 3001 5005
+
+70002 65.26 2012-10-05 3002 5001
+
+```
+select max(purch_amt) as MAXIMUM from orders;
 ```
 
 **Output:**
+<img width="1313" height="306" alt="image" src="https://github.com/user-attachments/assets/018884a6-804a-4626-8937-8f421b5c2f43" />
 
-![Output4](output.png)
 
 **Question 5**
 ---
--- Paste Question 5 here
+Write a SQL query to calculate total available amount of fruits that has a price greater than 0.5 . Return total Count.
 
-```sql
--- Paste your SQL code below for Question 5
+Note: Inventory attribute contains amount of fruits
+
+Table: fruits
+
+name type
+
+```
+select sum(inventory) as total_available_amount 
+from fruits
+where price>0.5 ;
 ```
 
 **Output:**
-
-![Output5](output.png)
+<img width="1318" height="306" alt="image" src="https://github.com/user-attachments/assets/75ecc554-5264-4044-895f-dba8bdc0833d" />
 
 **Question 6**
 ---
--- Paste Question 6 here
+Write a SQL query that counts the number of unique salespeople. Return number of salespeople.
 
-```sql
--- Paste your SQL code below for Question 6
+Sample table: orders
+
+ord_no purch_amt ord_date customer_id salesman_id
+
+70001 150.5 2012-10-05 3005 5002
+
+70009 270.65 2012-09-10 3001 5005
+
+70002 65.26 2012-10-05 3002 5001
+
+```
+select count(distinct salesman_id) as COUNT from orders;
 ```
 
 **Output:**
+<img width="1307" height="305" alt="image" src="https://github.com/user-attachments/assets/19681d14-c7e6-4f2e-81e5-37d1d6506325" />
 
-![Output6](output.png)
 
 **Question 7**
 ---
--- Paste Question 7 here
+Write the SQL query that accomplishes the grouping of data by age, calculates the average income for each age group, and includes only those age groups where the average income falls between 300,000 and 500,000.
 
-```sql
--- Paste your SQL code below for Question 7
+Sample table: employee
+
+```
+select age, AVG(income)
+from employee
+group by age
+having AVG(income) between 300000 and 500000;
 ```
 
 **Output:**
+<img width="1313" height="337" alt="image" src="https://github.com/user-attachments/assets/57f3143a-d81b-49fe-a0ac-32d05d23736b" />
 
-![Output7](output.png)
 
 **Question 8**
 ---
--- Paste Question 8 here
+Write the SQL query that accomplishes the grouping of data by joining date (jdate), calculates the total work hours for each date, and excludes dates where the total work hour sum is not greater than 40.
 
-```sql
--- Paste your SQL code below for Question 8
+Sample table: employee1
+
+```
+SELECT jdate,SUM(workhour)
+from employee1
+group by jdate
+having SUM(workhour)>40;
 ```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1315" height="362" alt="image" src="https://github.com/user-attachments/assets/ffaa3390-622a-49c4-99d7-e3a97f455f66" />
 
 **Question 9**
 ---
--- Paste Question 9 here
+Write the SQL query that achieves the grouping of data by city, calculates the total income for each city, and includes only those cities where the total income sum is greater than 200,000.
 
-```sql
--- Paste your SQL code below for Question 9
+Sample table: employee
+
+```
+SELECT city,SUM(income) as Income
+from employee
+group by city
+having SUM(income) > 200000;
 ```
 
 **Output:**
+<img width="1321" height="471" alt="image" src="https://github.com/user-attachments/assets/8d0b28de-fa26-47df-824b-27810a9729de" />
 
-![Output9](output.png)
 
 **Question 10**
 ---
--- Paste Question 10 here
+Write a SQL query to calculate total purchase amount of all orders. Return total purchase amount.
 
-```sql
--- Paste your SQL code below for Question 10
+Sample table: orders
+
+```
+select sum(purch_amt) as TOTAL from orders;
 ```
 
 **Output:**
 
-![Output10](output.png)
+<img width="1310" height="308" alt="image" src="https://github.com/user-attachments/assets/2e65fa55-e9ea-41a6-b04f-dfe840843499" />
 
 
 ## RESULT
