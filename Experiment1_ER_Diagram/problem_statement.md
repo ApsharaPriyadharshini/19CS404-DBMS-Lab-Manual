@@ -22,26 +22,16 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 - Payments tracked for memberships and sessions.
 
 ### ER Diagram:
-*Paste or attach your diagram here*  
-![ER Diagram](er_diagram_fitness.png)
+<img width="1010" height="676" alt="image" src="https://github.com/user-attachments/assets/32fed578-04e8-4115-b60f-91a08408f542" />
+
 
 ### Entities and Attributes
 
-| Entity | Attributes (PK, FK) | Notes |
-|--------|--------------------|-------|
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
+<img width="972" height="281" alt="image" src="https://github.com/user-attachments/assets/f79aaffb-f421-4ac8-90e8-99a6e1581214" />
 
 ### Relationships and Constraints
-
-| Relationship | Cardinality | Participation | Notes |
-|--------------|------------|---------------|-------|
-|              |            |               |       |
-|              |            |               |       |
-|              |            |               |       |
+<img width="827" height="307" alt="image" src="https://github.com/user-attachments/assets/9d1c9976-c74e-4042-8283-ddb611ad15f7" />
+           |            |               |       |
 
 ### Assumptions
 - 
