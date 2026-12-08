@@ -104,124 +104,173 @@ CREATE TABLE Table_Name (
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+---
 
-```sql
--- Paste your SQL code below for Question 1
+
+```
+CREATE TABLE Bonuses(
+BonusID INT PRIMARY KEY,
+EmployeeID INT,
+BonusAmount REAL CHECK(BonusAmount>0),
+BonusDate DATE,
+Reason TEXT NOT NULL
+);
 ```
 
 **Output:**
 
-![Output1](output.png)
+<img width="1457" height="321" alt="image" src="https://github.com/user-attachments/assets/b0e201b8-8f87-44d9-8c5d-aa21114f53fc" />
+
 
 **Question 2**
 ---
--- Paste Question 2 here
+<img width="920" height="199" alt="image" src="https://github.com/user-attachments/assets/ab26c8e1-d061-4924-9af1-044e9d382e65" />
 
-```sql
--- Paste your SQL code below for Question 2
+```
+INSERT INTO Products(ProductID,Name,Category,Price,Stock)
+VALUES(101,'Laptop','Electronics',1500,50);
 ```
 
 **Output:**
+<img width="1462" height="213" alt="image" src="https://github.com/user-attachments/assets/c1b6deaa-f28a-43c5-a6c9-9d781bb023ea" />
 
-![Output2](output.png)
 
 **Question 3**
 ---
--- Paste Question 3 here
+<img width="850" height="355" alt="image" src="https://github.com/user-attachments/assets/32d76caf-df1d-40d8-b418-a6fb248840e8" />
 
-```sql
--- Paste your SQL code below for Question 3
+
+```
+CREATE TABLE item(
+item_id TEXT PRIMARY KEY,
+item_desc TEXT NOT NULL,
+rate INT NOT NULL,
+icom_id TEXT(4),
+FOREIGN KEY (icom_id) REFERENCES company(com_id)
+ON UPDATE CASCADE
+ON DELETE CASCADE
+);
 ```
 
 **Output:**
+<img width="1256" height="260" alt="image" src="https://github.com/user-attachments/assets/0bc18c9f-bee0-477d-9359-94ca7ba5cb41" />
 
-![Output3](output.png)
 
 **Question 4**
 ---
--- Paste Question 4 here
+<img width="1152" height="250" alt="image" src="https://github.com/user-attachments/assets/7a6af73f-6515-4ee2-93a2-2d1e25dc89ff" />
 
-```sql
--- Paste your SQL code below for Question 4
+
+```
+CREATE TABLE ProjectAssignments(
+AssignmentID INT PRIMARY KEY,
+EmployeeID INT,
+ProjectID INT,
+AssignmentDate DATE NOT NULL,
+FOREIGN KEY (EmployeeID) REFERENCES Employees(EmployeeID),
+FOREIGN KEY (ProjectID) REFERENCES Projects(ProjectID)
+);
 ```
 
 **Output:**
-
-![Output4](output.png)
+<img width="1246" height="211" alt="image" src="https://github.com/user-attachments/assets/7aa597df-4b14-48e4-9998-5d721a7b181f" />
 
 **Question 5**
 ---
--- Paste Question 5 here
+<img width="796" height="266" alt="image" src="https://github.com/user-attachments/assets/7ca626bc-a263-4239-9001-1483a8f3b971" />
 
-```sql
--- Paste your SQL code below for Question 5
+
+```
+INSERT INTO Books(ISBN,Title,Author,Publisher,YearPublished)
+SELECT  ISBN, Title, Author, Publisher, YearPublished
+FROM  Out_of_print_books;
 ```
 
 **Output:**
+<img width="1238" height="220" alt="image" src="https://github.com/user-attachments/assets/da081fa6-4369-421f-9807-644b4e77eef2" />
 
-![Output5](output.png)
 
 **Question 6**
 ---
--- Paste Question 6 here
+<img width="754" height="313" alt="image" src="https://github.com/user-attachments/assets/dad631c5-2c22-4a46-a316-364cb4883062" />
 
-```sql
--- Paste your SQL code below for Question 6
+```
+CREATE TABLE Events(
+EventID INTEGER,
+EventName TEXT,
+EventDate DATE
+);
 ```
 
 **Output:**
+<img width="1245" height="294" alt="image" src="https://github.com/user-attachments/assets/ac9a47b6-84c1-4cb0-aece-b7ea228c6ce9" />
 
-![Output6](output.png)
 
 **Question 7**
 ---
--- Paste Question 7 here
+<img width="1257" height="396" alt="image" src="https://github.com/user-attachments/assets/bbb86511-1b9f-4939-8548-e30d0cb3c3b3" />
 
-```sql
--- Paste your SQL code below for Question 7
+```
+INSERT INTO Products(ProductID,Name,Category,Price,Stock)
+VALUES(106,'Fitness Tracker','Wearables',NULL,NULL);
+INSERT INTO Products(ProductID,Name,Category,Price,Stock)
+VALUES(107,'Laptop','Electronics',999.99,50);
+INSERT INTO Products(ProductID,Name,Category,Price,Stock)
+VALUES(108,'Wireless Earbuds','Accessories',NULL,100);
 ```
 
 **Output:**
+<img width="1244" height="201" alt="image" src="https://github.com/user-attachments/assets/baaa78a3-6a28-421b-8251-a15901dc014c" />
 
-![Output7](output.png)
 
 **Question 8**
 ---
--- Paste Question 8 here
+<img width="846" height="467" alt="image" src="https://github.com/user-attachments/assets/e35515e5-259b-4c68-b9f7-da8c5bdc2f76" />
 
-```sql
--- Paste your SQL code below for Question 8
+
+```
+ALTER TABLE Companies ADD COLUMN designation varchar(50);
+ALTER TABLE Companies ADD COLUMN net_salary number;
+ALTER TABLE Companies ADD COLUMN dob date;
 ```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1247" height="321" alt="image" src="https://github.com/user-attachments/assets/19267a9f-9794-410b-ba4a-ce83018e6b8d" />
+
 
 **Question 9**
 ---
--- Paste Question 9 here
+<img width="1258" height="197" alt="image" src="https://github.com/user-attachments/assets/850ca713-5c0c-4030-be38-5f3bc6e33044" />
 
-```sql
--- Paste your SQL code below for Question 9
+
+```
+CREATE TABLE jobs(
+job_id INT,
+job_title TEXT DEFAULT '',
+min_salary INT DEFAULT 8000,
+max_salary INT DEFAULT NULL);
 ```
 
 **Output:**
 
-![Output9](output.png)
+<img width="1249" height="252" alt="image" src="https://github.com/user-attachments/assets/8f286c9b-b4e7-4e57-92d3-84311762dc3f" />
+
 
 **Question 10**
 ---
--- Paste Question 10 here
+<img width="1210" height="182" alt="image" src="https://github.com/user-attachments/assets/577afeaa-9dba-4a71-b970-6e973f6a840a" />
 
-```sql
--- Paste your SQL code below for Question 10
+
+```
+ALTER TABLE Student_details ADD COLUMN Email VARCHAR(50);
+ALTER TABLE Student_details ADD COLUMN MARKS INT DEFAULT 0;
 ```
 
 **Output:**
 
-![Output10](output.png)
+
+<img width="1246" height="183" alt="image" src="https://github.com/user-attachments/assets/f6a6db64-4e1b-469e-a595-b65ee8be29a7" />
 
 
 ## RESULT
