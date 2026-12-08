@@ -34,9 +34,11 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
            |            |               |       |
 
 ### Assumptions
-- 
-- 
-- 
+- A member can join multiple programs.
+- Trainers can be assigned to multiple programs.
+- Personal training sessions always involve one trainer and one member.
+ 
+ 
 
 ---
 
@@ -54,31 +56,24 @@ The Central Library wants to manage book lending and cultural events.
 - Overdue fines apply for late returns.
 
 ### ER Diagram:
-*Paste or attach your diagram here*  
-![ER Diagram](er_diagram_library.png)
+<img width="868" height="842" alt="image" src="https://github.com/user-attachments/assets/f9c5c7fd-bb4d-4c10-8659-26ae35bc4380" />
+
 
 ### Entities and Attributes
 
-| Entity | Attributes (PK, FK) | Notes |
-|--------|--------------------|-------|
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
+<img width="851" height="280" alt="image" src="https://github.com/user-attachments/assets/5bfeeac9-960a-48b4-9d79-b518ba7d8612" />
+
 
 ### Relationships and Constraints
+<img width="826" height="245" alt="image" src="https://github.com/user-attachments/assets/76fbd8bd-eeff-42ac-8f2b-a7edbbea82bb" />
 
-| Relationship | Cardinality | Participation | Notes |
-|--------------|------------|---------------|-------|
-|              |            |               |       |
-|              |            |               |       |
-|              |            |               |       |
 
 ### Assumptions
-- 
-- 
-- 
+- A member can borrow multiple books, but each loan entry is for one book at a time.
+- FineAmount is calculated separately and stored in the Loan entity.
+- A room can host many events but an event can take place in only one room.
+
+ 
 
 ---
 
@@ -96,31 +91,26 @@ A popular restaurant wants to manage reservations, orders, and billing.
 - Waiters assigned to serve reservations.
 
 ### ER Diagram:
-*Paste or attach your diagram here*  
-![ER Diagram](er_diagram_restaurant.png)
+<img width="952" height="625" alt="image" src="https://github.com/user-attachments/assets/c1eba71a-783d-4c91-913a-cf4564c39ed2" />
+
 
 ### Entities and Attributes
 
-| Entity | Attributes (PK, FK) | Notes |
-|--------|--------------------|-------|
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
+<img width="872" height="283" alt="image" src="https://github.com/user-attachments/assets/ac2f75e2-3ccb-4c02-9eae-24e501060111" />
+
 
 ### Relationships and Constraints
 
-| Relationship | Cardinality | Participation | Notes |
-|--------------|------------|---------------|-------|
-|              |            |               |       |
-|              |            |               |       |
-|              |            |               |       |
+<img width="698" height="271" alt="image" src="https://github.com/user-attachments/assets/ad9dcf50-7e71-4cec-99b0-df3c85832c4b" />
+
 
 ### Assumptions
-- 
-- 
-- 
+- A customer may or may not make a reservation before ordering.
+- Each order contains one dish per entry (multiple dishes = multiple order entries).
+- Billing is done per reservation, not per individual order.
+- A waiter can serve multiple orders but an order is handled by exactly one waiter.
+
+
 
 ---
 
