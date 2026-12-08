@@ -67,7 +67,6 @@ The Central Library wants to manage book lending and cultural events.
 ### Relationships and Constraints
 <img width="826" height="245" alt="image" src="https://github.com/user-attachments/assets/76fbd8bd-eeff-42ac-8f2b-a7edbbea82bb" />
 
-
 ### Assumptions
 - A member can borrow multiple books, but each loan entry is for one book at a time.
 - FineAmount is calculated separately and stored in the Loan entity.
